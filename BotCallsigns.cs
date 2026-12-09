@@ -18,10 +18,10 @@ public sealed class BotCallsignsMetadata : IModMetadata
 {
     public string ModGuid { get; init; } = "com.harmonyzt.botcallsigns";
     public string Name { get; init; } = "Bot Callsigns";
-    public Range SptVersion { get; init; } = new("~4.1.3");
+    public Range SptVersion { get; init; } = new("~5.0.0");
     public string Author { get; init; } = "harmony";
     public List<string>? Contributors { get; init; } = ["yuyui.moe", "Helldiver"];
-    public Version Version { get; init; } = new("2.0.6");
+    public Version Version { get; init; } = new("3.0.0");
     public bool HasPrepatcher { get; init; }
     public List<string>? Incompatibilities { get; init; }
     public Dictionary<string, SemanticVersioning.Range>? ModDependencies { get; init; }
